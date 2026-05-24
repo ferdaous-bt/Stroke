@@ -14,22 +14,6 @@ The demo covers: professional login, patient creation, clinical-data entry wizar
 
 ---
 
-## Screenshots
-
-| Login (medical professionals only) | Patient dashboard |
-| :--: | :--: |
-| ![Login](docs/screenshots/01_login.png) | ![Dashboard](docs/screenshots/02_dashboard.png) |
-
-| Clinical data wizard | AI prediction result |
-| :--: | :--: |
-| ![Patient wizard](docs/screenshots/06_patient_wizard.png) | ![Prediction result](docs/screenshots/07_prediction_result.png) |
-
-| Model metrics dashboard |
-| :--: |
-| ![Metrics](docs/screenshots/09_admin_stats.png) |
-
----
-
 ## Features
 
 - **Professional login** — email validation restricted to medical domains (`@*hopital`, `@*hospital`, `dr.*`, `*.md`, etc.).
